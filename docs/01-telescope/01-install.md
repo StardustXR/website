@@ -5,7 +5,7 @@ sidebar_position: 1
 
 :::warning
 
-Make sure to have [WiVRn](https://lvra.gitlab.io/docs/fossvr/wivrn/), [Monado](https://lvra.gitlab.io/docs/fossvr/monado/)/[Envision](https://lvra.gitlab.io/docs/fossvr/envision/), or (if necessary) [SteamVR](https://lvra.gitlab.io/docs/steamvr/) installed!
+Make sure to have [WiVRn](https://vronlinux.org/docs/fossvr/wivrn/), [Monado](https://vronlinux.org/docs/fossvr/monado/)/[Envision](https://vronlinux.org/docs/fossvr/envision/), or (if necessary) [SteamVR](https://vronlinux.org/docs/steamvr/) installed!
 
 :::
 
@@ -51,6 +51,7 @@ sudo rpm-ostree install stardust-xr-telescope
 
 ### Other Distributions
 
-Download the AppImage from https://github.com/StardustXR/telescope/releases/latest.
+Download the AppImage from https://github.com/StardustXR/bootstrap/releases/latest.
+on desktop you probably want the x86_64 one. if you're trying to run this on a steam frame (which is not officially supported yet) grab the aarch64_static-openxr one. 
 
 We know AppImages aren't ideal (for social and technical reasons), but bundling what is essentially a DE is hard work! [Let us know](https://discord.gg/A9w7fKE) if you can do better.

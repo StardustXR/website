@@ -25,9 +25,10 @@ Stardust XR is actively looking for help with development to expand the project.
 
 - **Standard Interfaces**: Utilizes Wayland for 2D app integration.
 
-- **Stardust Protocol**: Implements a special protocol for:
+- **Stardust Protocols**: Implements special protocols for:
   - Creating virtual objects
   - Developing 3D UIs around 2D apps (Panel Shells)
+  - And much more
 
 - **Personal Device Interaction**: Focuses on individual user interactions rather than collaborative 3D spaces.
 

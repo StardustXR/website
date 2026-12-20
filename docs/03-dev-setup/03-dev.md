@@ -23,7 +23,7 @@ The minimal recommended setup is `hexagon-launcher` from `protostar` and `flatla
 
 ### 2D apps
 
-For 2D apps to connect to the Stardust XR server you need to set the `WAYLAND_DISPLAY` environment variable for the 2D app, assuming you're running a normal Wayland compositor and one stardust server this should be `wayland-1`.
-The server automatically sets this env var for the startup script.
+For 2D apps to connect to the Stardust XR you need to run the `stardust-xr-wayland-service`, passing it a wayland display that is should listen on as an argument. a free wayland display can be found using `display-socket-finder wayland` (also provided by the `stardust-xr-wayland-service` package).
+You probably should set this up in your startup script.
 
-The Wayland compositor included in the server doesn't natively implement xwayland, we recommend using [**xwayland-satellite**](https://github.com/Supreeeme/xwayland-satellite) for X11 compatibility.
+The Wayland Service doesn't natively implement xwayland, we recommend using [**xwayland-satellite**](https://github.com/Supreeeme/xwayland-satellite) for X11 compatibility.
