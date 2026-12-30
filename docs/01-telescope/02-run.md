@@ -15,4 +15,10 @@ If you're using WiVRn you can also launch Telescope from the builtin app launche
 
 ## AppImage
 
-Run `Telescope-x86_64.AppImage` directly.
+First, make the telescope appimage executable by typing in a terminal
+
+```sh
+chmod +x [telescope-name].AppImage
+```
+
+Then run the telescope appimage directly.
